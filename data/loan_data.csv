@@ -1,4 +1,4 @@
-Customer_ID,Age,Occupation,Annual_Income,Credit_Score,Existing_Loan,Dependents,Loan_Amount,Loan_Term,Interest_Rate,Missed_Payments,Previous_Default,DTI_Ratio,Default
+Customer_ID,Age,Occupation,Annual_Income,Credit_Score,Existing_Loan,Dependents,Loan_Amount,Loan_Term,Interest_Rate,Missed_Payments,Previous_Default,DTI_Ratio,Loan_Status
 1001,59,Self-Employed,896155,615,No,4,2106408,84,7.69,3,No,22.11,No
 1002,49,Salaried,1035367,471,Yes,2,2318620,240,9.36,6,No,23.12,Yes
 1003,35,Salaried,1678967,705,Yes,3,1513532,12,13.03,0,No,18.21,No

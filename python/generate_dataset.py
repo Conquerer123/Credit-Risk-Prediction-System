@@ -54,7 +54,7 @@ dti_ratio = np.round(
 )
 
 # -----------------------------
-# Determine Default
+# Determine Loan Status
 # -----------------------------
 
 risk_score = np.zeros(NUM_RECORDS)
@@ -66,7 +66,7 @@ risk_score += (previous_default == "Yes") * 4
 risk_score += (dti_ratio > 45) * 2
 risk_score += (loan_amount > 1500000) * 1
 
-default = np.where(risk_score >= 6, "Yes", "No")
+loan_status = np.where(risk_score >= 6, "Yes", "No")
 
 df = pd.DataFrame({
     "Customer_ID": customer_id,
@@ -82,7 +82,7 @@ df = pd.DataFrame({
     "Missed_Payments": missed_payments,
     "Previous_Default": previous_default,
     "DTI_Ratio": dti_ratio,
-    "Default": default
+    "Loan_Status": loan_status
 })
 
 df.to_csv("data/loan_data.csv", index=False)
