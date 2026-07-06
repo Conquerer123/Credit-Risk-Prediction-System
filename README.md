@@ -254,13 +254,14 @@ python python/predict.py
 
 # 📈 Future Improvements
 
-- Streamlit Web Dashboard
-- REST API using Flask/FastAPI
-- Hyperparameter Tuning
-- XGBoost Implementation
-- Real Banking Dataset Integration
-- Docker Deployment
-- Cloud Deployment
+- Deploy the application on Streamlit Community Cloud or Render.
+- Integrate with a real-world banking or financial dataset.
+- Add Explainable AI (SHAP/LIME) to explain model predictions.
+- Implement user authentication and role-based access.
+- Store prediction history in the SQLite database.
+- Expose the prediction model through a REST API using FastAPI.
+- Add Docker support for easy deployment.
+- Enable batch prediction using CSV file uploads.
 
 ---
 
